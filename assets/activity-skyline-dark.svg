@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="550" viewBox="0 0 880 550" role="img" aria-label="22,331 contributions since 1 Aug 2026">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="550" viewBox="0 0 880 550" role="img" aria-label="22,495 contributions since 1 Aug 2026">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',Inter,'Segoe UI',Helvetica,Arial,sans-serif;fill:#ECEDF2}.m{fill:#A2A7B5}.cap{font-size:11px;letter-spacing:.06em}.b{font-weight:600}</style>
 <rect x="0.5" y="0.5" width="879" height="549" rx="12" fill="#171A21" stroke="#2B2F3A"/>
 <text class="m cap" x="28" y="40">SINCE 1 AUG 2026</text>
-<text class="b" x="28" y="88" font-size="46">22,331</text>
+<text class="b" x="28" y="88" font-size="46">22,495</text>
 <text class="m" x="198" y="88" font-size="17">contributions in 120 days</text>
 <rect x="713.6" y="24" width="138.4" height="26" rx="13" fill="#F2B04B" fill-opacity=".16"/>
 <circle cx="726.6" cy="37" r="4" fill="#F2B04B"/>
 <text x="736.6" y="41.5" font-size="12" fill="#F2B04B" class="b">106 days in a row</text>
 <rect x="28.0" y="118" width="197.0" height="68" rx="10" fill="#1D2029"/>
-<text class="b" x="44.0" y="152" font-size="24">186</text>
+<text class="b" x="44.0" y="152" font-size="24">187</text>
 <text class="m" x="44.0" y="172" font-size="12">a day, on average</text>
 <rect x="237.0" y="118" width="197.0" height="68" rx="10" fill="#1D2029"/>
 <text class="b" x="253.0" y="152" font-size="24">622</text>
@@ -17,8 +17,8 @@
 <text class="b" x="462.0" y="152" font-size="24">53</text>
 <text class="m" x="462.0" y="172" font-size="12">days over 200</text>
 <rect x="655.0" y="118" width="197.0" height="68" rx="10" fill="#1D2029"/>
-<text class="b" x="671.0" y="152" font-size="24">17,414</text>
-<text class="m" x="671.0" y="172" font-size="12">commits · 4,877 pull requests</text>
+<text class="b" x="671.0" y="152" font-size="24">17,539</text>
+<text class="m" x="671.0" y="172" font-size="12">commits · 4,916 pull requests</text>
 <line x1="64" x2="852" y1="410.6" y2="410.6" stroke="#2B2F3A" stroke-dasharray="2 4"/>
 <text class="m" x="56" y="414.6" font-size="11" text-anchor="end">100</text>
 <line x1="64" x2="852" y1="379.1" y2="379.1" stroke="#2B2F3A" stroke-dasharray="2 4"/>
@@ -151,13 +151,13 @@
 <rect x="792.9" y="295.2" width="4.6" height="146.8" rx="2.0" fill="#E9A23B"><title>467 on 2026-11-20</title></rect>
 <rect x="799.5" y="326.7" width="4.6" height="115.3" rx="2.0" fill="#C98A2E"><title>367 on 2026-11-21</title></rect>
 <rect x="806.0" y="373.8" width="4.6" height="68.2" rx="2.0" fill="#7C8BEE"><title>217 on 2026-11-22</title></rect>
-<rect x="812.6" y="383.5" width="4.6" height="58.5" rx="2.0" fill="#5565C8"><title>186 on 2026-11-23</title></rect>
-<rect x="819.2" y="387.0" width="4.6" height="55.0" rx="2.0" fill="#5565C8"><title>175 on 2026-11-24</title></rect>
+<rect x="812.6" y="383.2" width="4.6" height="58.8" rx="2.0" fill="#5565C8"><title>187 on 2026-11-23</title></rect>
+<rect x="819.2" y="386.7" width="4.6" height="55.3" rx="2.0" fill="#5565C8"><title>176 on 2026-11-24</title></rect>
 <rect x="825.7" y="388.9" width="4.6" height="53.1" rx="2.0" fill="#5565C8"><title>169 on 2026-11-25</title></rect>
 <rect x="832.3" y="320.7" width="4.6" height="121.3" rx="2.0" fill="#C98A2E"><title>386 on 2026-11-26</title></rect>
-<rect x="838.9" y="351.2" width="4.6" height="90.8" rx="2.0" fill="#7C8BEE"><title>289 on 2026-11-27</title></rect>
-<rect x="845.4" y="433.2" width="4.6" height="8.8" rx="2.0" fill="#262C52"><title>28 on 2026-11-28</title></rect>
-<path d="M66.3,442.0 L72.8,442.0 L79.4,442.0 L86.0,442.0 L92.5,442.0 L99.1,442.0 L105.7,439.8 L112.2,438.3 L118.8,438.3 L125.4,435.9 L131.9,434.2 L138.5,433.5 L145.1,432.6 L151.7,434.8 L158.2,436.0 L164.8,435.8 L171.3,437.7 L177.9,434.7 L184.5,434.8 L191.0,435.7 L197.6,435.5 L204.2,434.4 L210.8,433.8 L217.3,431.3 L223.9,432.2 L230.4,429.9 L237.0,428.4 L243.6,427.9 L250.2,427.8 L256.7,426.5 L263.3,421.9 L269.9,420.0 L276.4,418.4 L283.0,410.9 L289.6,401.8 L296.1,396.4 L302.7,390.5 L309.3,387.4 L315.8,380.9 L322.4,374.7 L328.9,375.2 L335.5,375.8 L342.1,372.6 L348.7,369.2 L355.2,377.1 L361.8,381.3 L368.4,390.2 L374.9,396.5 L381.5,399.0 L388.1,406.9 L394.6,407.2 L401.2,400.4 L407.8,401.2 L414.3,400.3 L420.9,392.1 L427.4,394.6 L434.0,381.7 L440.6,380.3 L447.2,388.1 L453.7,389.7 L460.3,383.6 L466.9,370.7 L473.4,351.4 L480.0,352.7 L486.6,337.3 L493.1,332.8 L499.7,322.8 L506.2,322.7 L512.8,329.6 L519.4,333.4 L525.9,329.8 L532.5,332.2 L539.1,327.1 L545.6,329.4 L552.2,329.2 L558.8,339.9 L565.3,333.8 L571.9,343.1 L578.5,362.2 L585.0,364.7 L591.6,369.6 L598.2,369.3 L604.8,365.7 L611.3,377.5 L617.9,379.2 L624.4,373.2 L631.0,371.3 L637.6,369.4 L644.1,369.8 L650.7,363.2 L657.3,367.2 L663.8,351.9 L670.4,356.9 L677.0,354.5 L683.5,355.3 L690.1,344.8 L696.7,350.6 L703.2,350.4 L709.8,358.1 L716.4,356.5 L722.9,360.0 L729.5,357.8 L736.1,370.3 L742.6,369.5 L749.2,360.8 L755.8,364.1 L762.3,366.3 L768.9,363.3 L775.5,367.0 L782.0,366.2 L788.6,369.4 L795.2,367.2 L801.8,361.5 L808.3,358.6 L814.9,362.9 L821.4,363.0 L828.0,363.4 L834.6,353.7 L841.1,361.7 L847.7,376.9" fill="none" stroke="#ECEDF2" stroke-width="1.6" stroke-opacity=".7"/>
+<rect x="838.9" y="350.2" width="4.6" height="91.8" rx="2.0" fill="#7C8BEE"><title>292 on 2026-11-27</title></rect>
+<rect x="845.4" y="383.2" width="4.6" height="58.8" rx="2.0" fill="#5565C8"><title>187 on 2026-11-28</title></rect>
+<path d="M66.3,442.0 L72.8,442.0 L79.4,442.0 L86.0,442.0 L92.5,442.0 L99.1,442.0 L105.7,439.8 L112.2,438.3 L118.8,438.3 L125.4,435.9 L131.9,434.2 L138.5,433.5 L145.1,432.6 L151.7,434.8 L158.2,436.0 L164.8,435.8 L171.3,437.7 L177.9,434.7 L184.5,434.8 L191.0,435.7 L197.6,435.5 L204.2,434.4 L210.8,433.8 L217.3,431.3 L223.9,432.2 L230.4,429.9 L237.0,428.4 L243.6,427.9 L250.2,427.8 L256.7,426.5 L263.3,421.9 L269.9,420.0 L276.4,418.4 L283.0,410.9 L289.6,401.8 L296.1,396.4 L302.7,390.5 L309.3,387.4 L315.8,380.9 L322.4,374.7 L328.9,375.2 L335.5,375.8 L342.1,372.6 L348.7,369.2 L355.2,377.1 L361.8,381.3 L368.4,390.2 L374.9,396.5 L381.5,399.0 L388.1,406.9 L394.6,407.2 L401.2,400.4 L407.8,401.2 L414.3,400.3 L420.9,392.1 L427.4,394.6 L434.0,381.7 L440.6,380.3 L447.2,388.1 L453.7,389.7 L460.3,383.6 L466.9,370.7 L473.4,351.4 L480.0,352.7 L486.6,337.3 L493.1,332.8 L499.7,322.8 L506.2,322.7 L512.8,329.6 L519.4,333.4 L525.9,329.8 L532.5,332.2 L539.1,327.1 L545.6,329.4 L552.2,329.2 L558.8,339.9 L565.3,333.8 L571.9,343.1 L578.5,362.2 L585.0,364.7 L591.6,369.6 L598.2,369.3 L604.8,365.7 L611.3,377.5 L617.9,379.2 L624.4,373.2 L631.0,371.3 L637.6,369.4 L644.1,369.8 L650.7,363.2 L657.3,367.2 L663.8,351.9 L670.4,356.9 L677.0,354.5 L683.5,355.3 L690.1,344.8 L696.7,350.6 L703.2,350.4 L709.8,358.1 L716.4,356.5 L722.9,360.0 L729.5,357.8 L736.1,370.3 L742.6,369.5 L749.2,360.8 L755.8,364.1 L762.3,366.3 L768.9,363.3 L775.5,367.0 L782.0,366.2 L788.6,369.4 L795.2,367.2 L801.8,361.5 L808.3,358.6 L814.9,362.8 L821.4,362.9 L828.0,363.3 L834.6,353.6 L841.1,361.5 L847.7,369.5" fill="none" stroke="#ECEDF2" stroke-width="1.6" stroke-opacity=".7"/>
 <text x="486.6" y="238.5" font-size="11" text-anchor="middle" class="b" style="fill:#F2B04B">622 · 4 Oct</text>
 <text class="m" x="852" y="212" font-size="11" text-anchor="end">line: 7-day average</text>
 <text class="m" x="28.0" y="514" font-size="11">a day</text>
