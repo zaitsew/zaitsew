@@ -80,8 +80,6 @@ The rules, open questions and costs for all of it live in [Teyla](https://github
 <details>
 <summary>❄</summary>
 
-**25 December, 06:00.** Something crossed these repos overnight. Each README kept one minute of it, behind a snowflake or in the source. Put the minutes in order and you get one night.
-
-The snow on the roof has two sets of tracks. One is a sleigh's. In the other, the hind feet land ahead of the front.
+<img src=".github/egg/xmas.svg" width="100%" alt="25 December, 06:00. Something crossed these repos overnight. Each README kept one minute of it, behind a snowflake or in the source. Put the minutes in order and you get one night. The snow on the roof has two sets of tracks. One is a sleigh&#x27;s. In the other, the hind feet land ahead of the front.">
 
 </details>
