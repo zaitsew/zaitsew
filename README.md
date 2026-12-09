@@ -65,9 +65,4 @@ The rules, open questions and costs for all of it live in [Teyla](https://github
 
 <sub>Generated from my tools catalog, so it lists what ships today, not what is planned.</sub>
 
-<details>
-<summary>❄</summary>
-
-<img src=".github/egg/xmas.svg" width="100%" alt="25 December, 06:00. Something crossed these repos overnight. Each README kept one minute of it, behind a snowflake or in the source. Put the minutes in order and you get one night. The snow on the roof has two sets of tracks. One is a sleigh&#x27;s. In the other, the hind feet land ahead of the front.">
-
-</details>
+<img src=".github/egg/xmas.svg" width="100%" alt="25 December, 06:00. Something crossed these repos overnight. Each README kept one minute of it, at the very end. Put the minutes in order and you get one night. The snow on the roof has two sets of tracks. One is a sleigh&#x27;s. In the other, the hind feet land ahead of the front.">
