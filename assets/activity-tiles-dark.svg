@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="605" viewBox="0 0 880 605" role="img" aria-label="26,159 contributions since 1 Aug 2026">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="605" viewBox="0 0 880 605" role="img" aria-label="26,540 contributions since 1 Aug 2026">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',Inter,'Segoe UI',Helvetica,Arial,sans-serif;fill:#ECEDF2}.m{fill:#A2A7B5}.cap{font-size:11px;letter-spacing:.06em}.b{font-weight:600}</style>
 <rect x="0.5" y="0.5" width="879" height="604" rx="12" fill="#171A21" stroke="#2B2F3A"/>
 <text class="m cap" x="28" y="40">SINCE 1 AUG 2026</text>
-<text class="b" x="28" y="88" font-size="46">26,159</text>
-<text class="m" x="198" y="88" font-size="17">contributions in 142 days</text>
+<text class="b" x="28" y="88" font-size="46">26,540</text>
+<text class="m" x="198" y="88" font-size="17">contributions in 144 days</text>
 <rect x="713.6" y="24" width="138.4" height="26" rx="13" fill="#F2B04B" fill-opacity=".16"/>
 <circle cx="726.6" cy="37" r="4" fill="#F2B04B"/>
-<text x="736.6" y="41.5" font-size="12" fill="#F2B04B" class="b">128 days in a row</text>
+<text x="736.6" y="41.5" font-size="12" fill="#F2B04B" class="b">130 days in a row</text>
 <rect x="28.0" y="118" width="197.0" height="68" rx="10" fill="#1D2029"/>
 <text class="b" x="44.0" y="152" font-size="24">184</text>
 <text class="m" x="44.0" y="172" font-size="12">a day, on average</text>
@@ -14,11 +14,11 @@
 <text class="b" x="253.0" y="152" font-size="24">622</text>
 <text class="m" x="253.0" y="172" font-size="12">best day, 4 Oct</text>
 <rect x="446.0" y="118" width="197.0" height="68" rx="10" fill="#1D2029"/>
-<text class="b" x="462.0" y="152" font-size="24">60</text>
+<text class="b" x="462.0" y="152" font-size="24">63</text>
 <text class="m" x="462.0" y="172" font-size="12">days over 200</text>
 <rect x="655.0" y="118" width="197.0" height="68" rx="10" fill="#1D2029"/>
-<text class="b" x="671.0" y="152" font-size="24">20,285</text>
-<text class="m" x="671.0" y="172" font-size="12">commits · 5,831 pull requests</text>
+<text class="b" x="671.0" y="152" font-size="24">20,554</text>
+<text class="m" x="671.0" y="172" font-size="12">commits · 5,943 pull requests</text>
 <text class="m" x="28" y="268" font-size="11">Mon</text>
 <text class="m" x="28" y="338" font-size="11">Wed</text>
 <text class="m" x="28" y="408" font-size="11">Fri</text>
@@ -83,9 +83,9 @@
 <text x="288.5" y="442.5" font-size="11" text-anchor="middle" class="b" fill="#0E1015" style="fill:#0E1015">227</text>
 <rect x="309" y="214" width="29" height="29" rx="7" fill="#7C8BEE"><title>254 on 2026-09-13</title></rect>
 <text x="323.5" y="232.5" font-size="11" text-anchor="middle" class="b" fill="#0E1015" style="fill:#0E1015">254</text>
-<rect x="309" y="249" width="29" height="29" rx="7" fill="#303A78"><title>60 on 2026-09-14</title></rect>
-<rect x="309" y="284" width="29" height="29" rx="7" fill="#5565C8"><title>181 on 2026-09-15</title></rect>
-<text x="323.5" y="302.5" font-size="11" text-anchor="middle" class="b" fill="#FFFFFF" style="fill:#FFFFFF">181</text>
+<rect x="309" y="249" width="29" height="29" rx="7" fill="#303A78"><title>61 on 2026-09-14</title></rect>
+<rect x="309" y="284" width="29" height="29" rx="7" fill="#5565C8"><title>180 on 2026-09-15</title></rect>
+<text x="323.5" y="302.5" font-size="11" text-anchor="middle" class="b" fill="#FFFFFF" style="fill:#FFFFFF">180</text>
 <rect x="309" y="319" width="29" height="29" rx="7" fill="#262C52"><title>41 on 2026-09-16</title></rect>
 <rect x="309" y="354" width="29" height="29" rx="7" fill="#262C52"><title>48 on 2026-09-17</title></rect>
 <rect x="309" y="389" width="29" height="29" rx="7" fill="#3E4CA0"><title>148 on 2026-09-18</title></rect>
@@ -145,8 +145,8 @@
 <text x="463.5" y="407.5" font-size="11" text-anchor="middle" class="b" fill="#0E1015" style="fill:#0E1015">572</text>
 <rect x="449" y="424" width="29" height="29" rx="7" fill="#5565C8"><title>182 on 2026-10-17</title></rect>
 <text x="463.5" y="442.5" font-size="11" text-anchor="middle" class="b" fill="#FFFFFF" style="fill:#FFFFFF">182</text>
-<rect x="484" y="214" width="29" height="29" rx="7" fill="#3E4CA0"><title>143 on 2026-10-18</title></rect>
-<text x="498.5" y="232.5" font-size="11" text-anchor="middle" class="b" fill="#FFFFFF" style="fill:#FFFFFF">143</text>
+<rect x="484" y="214" width="29" height="29" rx="7" fill="#3E4CA0"><title>144 on 2026-10-18</title></rect>
+<text x="498.5" y="232.5" font-size="11" text-anchor="middle" class="b" fill="#FFFFFF" style="fill:#FFFFFF">144</text>
 <rect x="484" y="249" width="29" height="29" rx="7" fill="#5565C8"><title>195 on 2026-10-19</title></rect>
 <text x="498.5" y="267.5" font-size="11" text-anchor="middle" class="b" fill="#FFFFFF" style="fill:#FFFFFF">195</text>
 <rect x="484" y="284" width="29" height="29" rx="7" fill="#5565C8"><title>189 on 2026-10-20</title></rect>
@@ -267,12 +267,15 @@
 <text x="778.5" y="337.5" font-size="11" text-anchor="middle" class="b" fill="#FFFFFF" style="fill:#FFFFFF">177</text>
 <rect x="764" y="354" width="29" height="29" rx="7" fill="#5565C8"><title>185 on 2026-12-17</title></rect>
 <text x="778.5" y="372.5" font-size="11" text-anchor="middle" class="b" fill="#FFFFFF" style="fill:#FFFFFF">185</text>
-<rect x="764" y="389" width="29" height="29" rx="7" fill="#5565C8"><title>174 on 2026-12-18</title></rect>
-<text x="778.5" y="407.5" font-size="11" text-anchor="middle" class="b" fill="#FFFFFF" style="fill:#FFFFFF">174</text>
-<rect x="764" y="424" width="29" height="29" rx="7" fill="#5565C8"><title>200 on 2026-12-19</title></rect>
-<text x="778.5" y="442.5" font-size="11" text-anchor="middle" class="b" fill="#FFFFFF" style="fill:#FFFFFF">200</text>
-<rect x="799" y="214" width="29" height="29" rx="7" fill="#3E4CA0"><title>127 on 2026-12-20</title></rect>
-<text x="813.5" y="232.5" font-size="11" text-anchor="middle" class="b" fill="#FFFFFF" style="fill:#FFFFFF">127</text>
+<rect x="764" y="389" width="29" height="29" rx="7" fill="#5565C8"><title>176 on 2026-12-18</title></rect>
+<text x="778.5" y="407.5" font-size="11" text-anchor="middle" class="b" fill="#FFFFFF" style="fill:#FFFFFF">176</text>
+<rect x="764" y="424" width="29" height="29" rx="7" fill="#7C8BEE"><title>207 on 2026-12-19</title></rect>
+<text x="778.5" y="442.5" font-size="11" text-anchor="middle" class="b" fill="#0E1015" style="fill:#0E1015">207</text>
+<rect x="799" y="214" width="29" height="29" rx="7" fill="#7C8BEE"><title>296 on 2026-12-20</title></rect>
+<text x="813.5" y="232.5" font-size="11" text-anchor="middle" class="b" fill="#0E1015" style="fill:#0E1015">296</text>
+<rect x="799" y="249" width="29" height="29" rx="7" fill="#7C8BEE"><title>201 on 2026-12-21</title></rect>
+<text x="813.5" y="267.5" font-size="11" text-anchor="middle" class="b" fill="#0E1015" style="fill:#0E1015">201</text>
+<rect x="799" y="284" width="29" height="29" rx="7" fill="#262C52"><title>1 on 2026-12-22</title></rect>
 <rect x="64" y="529.0" width="29" height="2.0" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>0 in the week of 2026-07-26</title></rect>
 <rect x="99" y="529.0" width="29" height="2.0" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>83 in the week of 2026-08-02</title></rect>
 <rect x="134" y="528.1" width="29" height="2.9" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>133 in the week of 2026-08-09</title></rect>
@@ -286,7 +289,7 @@
 <rect x="414" y="477.0" width="29" height="54.0" rx="4" fill="#F2B04B" fill-opacity="1"><title>2,500 in the week of 2026-10-04</title></rect>
 <text x="428.5" y="471.0" font-size="11" text-anchor="middle" class="b" style="fill:#F2B04B">2,500</text>
 <rect x="449" y="483.4" width="29" height="47.6" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>2,202 in the week of 2026-10-11</title></rect>
-<rect x="484" y="500.8" width="29" height="30.2" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>1,399 in the week of 2026-10-18</title></rect>
+<rect x="484" y="500.8" width="29" height="30.2" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>1,400 in the week of 2026-10-18</title></rect>
 <rect x="519" y="487.7" width="29" height="43.3" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>2,006 in the week of 2026-10-25</title></rect>
 <rect x="554" y="490.7" width="29" height="40.3" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>1,868 in the week of 2026-11-01</title></rect>
 <rect x="589" y="493.5" width="29" height="37.5" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>1,734 in the week of 2026-11-08</title></rect>
@@ -294,8 +297,8 @@
 <rect x="659" y="495.5" width="29" height="35.5" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>1,645 in the week of 2026-11-22</title></rect>
 <rect x="694" y="498.4" width="29" height="32.6" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>1,508 in the week of 2026-11-29</title></rect>
 <rect x="729" y="512.9" width="29" height="18.1" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>838 in the week of 2026-12-06</title></rect>
-<rect x="764" y="505.9" width="29" height="25.1" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>1,160 in the week of 2026-12-13</title></rect>
-<rect x="799" y="528.3" width="29" height="2.7" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>127 in the week of 2026-12-20</title></rect>
+<rect x="764" y="505.7" width="29" height="25.3" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>1,169 in the week of 2026-12-13</title></rect>
+<rect x="799" y="520.2" width="29" height="10.8" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>498 in the week of 2026-12-20</title></rect>
 <text class="m" x="28" y="529" font-size="11">week</text>
 <text class="m" x="28.0" y="569" font-size="11">a day</text>
 <rect x="68.0" y="559" width="12" height="12" rx="3" fill="#20242E"/>
@@ -316,5 +319,5 @@
 <text class="m" x="551.6" y="569" font-size="11">401–500</text>
 <rect x="610.4" y="559" width="12" height="12" rx="3" fill="#FFC861"/>
 <text class="m" x="627.4" y="569" font-size="11">501+</text>
-<text class="m" x="852" y="587" font-size="11" text-anchor="end">GitHub contributions · updated 20 Dec 2026</text>
+<text class="m" x="852" y="587" font-size="11" text-anchor="end">GitHub contributions · updated 22 Dec 2026</text>
 </svg>
