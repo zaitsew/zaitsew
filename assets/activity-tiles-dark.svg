@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="605" viewBox="0 0 880 605" role="img" aria-label="26,540 contributions since 1 Aug 2026">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="605" viewBox="0 0 880 605" role="img" aria-label="26,542 contributions since 1 Aug 2026">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',Inter,'Segoe UI',Helvetica,Arial,sans-serif;fill:#ECEDF2}.m{fill:#A2A7B5}.cap{font-size:11px;letter-spacing:.06em}.b{font-weight:600}</style>
 <rect x="0.5" y="0.5" width="879" height="604" rx="12" fill="#171A21" stroke="#2B2F3A"/>
 <text class="m cap" x="28" y="40">SINCE 1 AUG 2026</text>
-<text class="b" x="28" y="88" font-size="46">26,540</text>
-<text class="m" x="198" y="88" font-size="17">contributions in 144 days</text>
-<rect x="713.6" y="24" width="138.4" height="26" rx="13" fill="#F2B04B" fill-opacity=".16"/>
-<circle cx="726.6" cy="37" r="4" fill="#F2B04B"/>
-<text x="736.6" y="41.5" font-size="12" fill="#F2B04B" class="b">130 days in a row</text>
+<text class="b" x="28" y="88" font-size="46">26,542</text>
+<text class="m" x="198" y="88" font-size="17">contributions in 147 days</text>
+<rect x="728.0" y="24" width="124.0" height="26" rx="13" fill="#F2B04B" fill-opacity=".16"/>
+<circle cx="741.0" cy="37" r="4" fill="#F2B04B"/>
+<text x="751.0" y="41.5" font-size="12" fill="#F2B04B" class="b">0 days in a row</text>
 <rect x="28.0" y="118" width="197.0" height="68" rx="10" fill="#1D2029"/>
-<text class="b" x="44.0" y="152" font-size="24">184</text>
+<text class="b" x="44.0" y="152" font-size="24">181</text>
 <text class="m" x="44.0" y="172" font-size="12">a day, on average</text>
 <rect x="237.0" y="118" width="197.0" height="68" rx="10" fill="#1D2029"/>
 <text class="b" x="253.0" y="152" font-size="24">622</text>
@@ -17,7 +17,7 @@
 <text class="b" x="462.0" y="152" font-size="24">63</text>
 <text class="m" x="462.0" y="172" font-size="12">days over 200</text>
 <rect x="655.0" y="118" width="197.0" height="68" rx="10" fill="#1D2029"/>
-<text class="b" x="671.0" y="152" font-size="24">20,554</text>
+<text class="b" x="671.0" y="152" font-size="24">20,556</text>
 <text class="m" x="671.0" y="172" font-size="12">commits · 5,943 pull requests</text>
 <text class="m" x="28" y="268" font-size="11">Mon</text>
 <text class="m" x="28" y="338" font-size="11">Wed</text>
@@ -275,7 +275,10 @@
 <text x="813.5" y="232.5" font-size="11" text-anchor="middle" class="b" fill="#0E1015" style="fill:#0E1015">296</text>
 <rect x="799" y="249" width="29" height="29" rx="7" fill="#7C8BEE"><title>201 on 2026-12-21</title></rect>
 <text x="813.5" y="267.5" font-size="11" text-anchor="middle" class="b" fill="#0E1015" style="fill:#0E1015">201</text>
-<rect x="799" y="284" width="29" height="29" rx="7" fill="#262C52"><title>1 on 2026-12-22</title></rect>
+<rect x="799" y="284" width="29" height="29" rx="7" fill="#262C52"><title>2 on 2026-12-22</title></rect>
+<rect x="799" y="319" width="29" height="29" rx="7" fill="#262C52"><title>1 on 2026-12-23</title></rect>
+<rect x="799" y="354" width="29" height="29" rx="7" fill="#20242E"><title>0 on 2026-12-24</title></rect>
+<rect x="799" y="389" width="29" height="29" rx="7" fill="#20242E"><title>0 on 2026-12-25</title></rect>
 <rect x="64" y="529.0" width="29" height="2.0" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>0 in the week of 2026-07-26</title></rect>
 <rect x="99" y="529.0" width="29" height="2.0" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>83 in the week of 2026-08-02</title></rect>
 <rect x="134" y="528.1" width="29" height="2.9" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>133 in the week of 2026-08-09</title></rect>
@@ -298,7 +301,7 @@
 <rect x="694" y="498.4" width="29" height="32.6" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>1,508 in the week of 2026-11-29</title></rect>
 <rect x="729" y="512.9" width="29" height="18.1" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>838 in the week of 2026-12-06</title></rect>
 <rect x="764" y="505.7" width="29" height="25.3" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>1,169 in the week of 2026-12-13</title></rect>
-<rect x="799" y="520.2" width="29" height="10.8" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>498 in the week of 2026-12-20</title></rect>
+<rect x="799" y="520.2" width="29" height="10.8" rx="4" fill="#9AA7F2" fill-opacity="0.55"><title>500 in the week of 2026-12-20</title></rect>
 <text class="m" x="28" y="529" font-size="11">week</text>
 <text class="m" x="28.0" y="569" font-size="11">a day</text>
 <rect x="68.0" y="559" width="12" height="12" rx="3" fill="#20242E"/>
@@ -319,5 +322,5 @@
 <text class="m" x="551.6" y="569" font-size="11">401–500</text>
 <rect x="610.4" y="559" width="12" height="12" rx="3" fill="#FFC861"/>
 <text class="m" x="627.4" y="569" font-size="11">501+</text>
-<text class="m" x="852" y="587" font-size="11" text-anchor="end">GitHub contributions · updated 22 Dec 2026</text>
+<text class="m" x="852" y="587" font-size="11" text-anchor="end">GitHub contributions · updated 25 Dec 2026</text>
 </svg>
